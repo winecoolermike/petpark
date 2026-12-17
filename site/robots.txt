@@ -1,0 +1,7 @@
+# PetPark is a GitHub Pages project site, so this file lives at /petpark/robots.txt.
+# Crawlers only read robots.txt at the host root (winecoolermike.github.io/robots.txt),
+# which this repo cannot control. Kept for reference and for tools that check it here.
+User-agent: *
+Allow: /
+
+Sitemap: https://winecoolermike.github.io/petpark/sitemap.xml

@@ -1,10 +1,30 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PetPark – pet-friendly RV parks & campgrounds</title>
+<title>Pet-Friendly RV Parks & Dog-Friendly Campgrounds Near You | PetPark</title>
+<meta name="description" content="Free search of 37,000+ US RV parks and campgrounds. See which allow dogs, leash and breed rules with the source quoted, plus the nearest vet.">
+<meta name="keywords" content="pet friendly rv parks, dog friendly campgrounds, pet friendly campgrounds near me, rv parks that allow dogs, campground pet policy, rv parks with no breed restrictions">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://winecoolermike.github.io/petpark/">
+<meta name="theme-color" content="#1d7a46">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PetPark">
+<meta property="og:title" content="Pet-Friendly RV Parks & Dog-Friendly Campgrounds Near You | PetPark">
+<meta property="og:description" content="Free search of 37,000+ US RV parks and campgrounds. See which allow dogs, leash and breed rules with the source quoted, plus the nearest vet.">
+<meta property="og:url" content="https://winecoolermike.github.io/petpark/">
+<meta property="og:image" content="https://winecoolermike.github.io/petpark/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PetPark: pet-friendly RV parks and dog-friendly campgrounds">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pet-Friendly RV Parks & Dog-Friendly Campgrounds Near You | PetPark">
+<meta name="twitter:description" content="Free search of 37,000+ US RV parks and campgrounds. See which allow dogs, leash and breed rules with the source quoted, plus the nearest vet.">
+<meta name="twitter:image" content="https://winecoolermike.github.io/petpark/og-image.png">
+<meta name="twitter:image:alt" content="PetPark: pet-friendly RV parks and dog-friendly campgrounds">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://winecoolermike.github.io/petpark/#website","name":"PetPark","url":"https://winecoolermike.github.io/petpark/","inLanguage":"en-US","description":"Search pet-friendly RV parks and dog-friendly campgrounds in the US with sourced pet policies.","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://winecoolermike.github.io/petpark/?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"WebApplication","@id":"https://winecoolermike.github.io/petpark/#app","name":"PetPark","url":"https://winecoolermike.github.io/petpark/","applicationCategory":"TravelApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://winecoolermike.github.io/petpark/og-image.png","description":"Find US campgrounds and RV parks that allow pets. Pet rules are shown as sourced facts or labeled inferences, with the nearest vet from OpenStreetMap.","isPartOf":{"@id":"https://winecoolermike.github.io/petpark/#website"}},{"@type":"FAQPage","@id":"https://winecoolermike.github.io/petpark/#faq","mainEntity":[{"@type":"Question","name":"Which campgrounds and RV parks allow dogs?","acceptedAnswer":{"@type":"Answer","text":"Search a city, ZIP or tap Near me. Each park card shows a pet policy chip. Parks with a sourced rule show the quoted source text and link; tick “Pets allowed (fact)” to show only those."}},{"@type":"Question","name":"What is the difference between a fact and an inference?","acceptedAnswer":{"@type":"Answer","text":"A fact quotes a public source (Recreation.gov, NPS or OpenStreetMap) with a link and the date we last checked it. An inference is our best guess from nearby data, such as a mapped dog park, and is labeled as a guess with a dashed bar."}},{"@type":"Question","name":"Are pet fees and breed restrictions listed?","acceptedAnswer":{"@type":"Answer","text":"Only when a source states them. Most free sources do not publish breed rules or pet fees, so many parks show “unknown”. Call the park to confirm before you go."}},{"@type":"Question","name":"I run a park. How do I fix our pet policy?","acceptedAnswer":{"@type":"Answer","text":"Use the Confirm your pet policy form. A reviewer checks it against your own website before anything is published."}}]}]}</script>
 <style>
 :root{--g:#1d7a46;--y:#b7791f;--r:#b42318;--mut:#667}
 *{box-sizing:border-box}body{margin:0;font:15px/1.4 system-ui,sans-serif;background:#f4f6f5;color:#1a1d1c}
 header{background:var(--g);color:#fff;padding:12px 14px;position:sticky;top:0;z-index:2}
-h1{font-size:18px;margin:0 0 8px}form{display:flex;gap:6px}input[type=search]{flex:1;padding:10px;border:0;border-radius:8px;font-size:16px}
+h1{font-size:18px;margin:0 0 8px}h1 small{display:block;font-size:12px;font-weight:500;color:#e6f4ec}form{display:flex;gap:6px}input[type=search]{flex:1;padding:10px;border:0;border-radius:8px;font-size:16px}
 button{padding:10px 12px;border:0;border-radius:8px;background:#fff;color:var(--g);font-weight:600;font-size:14px}
 .f{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px}.f label{white-space:nowrap;background:#ffffff26;padding:5px 9px;border-radius:99px;font-size:13px}
 .f select{border-radius:6px;border:0;font-size:13px}
@@ -18,8 +38,10 @@ button{padding:10px 12px;border:0;border-radius:8px;background:#fff;color:var(--
 .b{font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;color:#fff}.v{background:var(--g)}.l{background:var(--y)}.u{background:#888}
 q{font-style:italic;color:#333}a{color:var(--g)}small{color:var(--mut)}.held{outline:2px solid var(--r)}
 footer{font-size:11px;color:var(--mut);padding:10px 14px}
+#intro{padding:10px 14px 0;font-size:14px}#intro h2{font-size:15px;margin:0 0 4px}#intro p{margin:0 0 6px}
+#faq{padding:0 14px 6px;font-size:13px}#faq h2{font-size:15px;margin:8px 0 4px}#faq details{background:#fff;border-radius:8px;padding:8px 10px;margin:0 0 6px}#faq summary{font-weight:600;cursor:pointer}#faq p{margin:6px 0 0}
 </style></head><body>
-<header><h1>🐾 PetPark</h1>
+<header><h1>🐾 PetPark <small>Pet-friendly RV parks &amp; dog-friendly campgrounds</small></h1>
 <form id="q"><input type="search" id="loc" placeholder="City, ZIP, or lat,lon" aria-label="Location"><button>Go</button><button type="button" id="me">📍 Near me</button></form>
 <div class="f">
 <label><input type="checkbox" id="fPets"> Pets allowed (fact)</label>
@@ -29,6 +51,15 @@ footer{font-size:11px;color:var(--mut);padding:10px 14px}
 <label><input type="checkbox" id="fVet"> Vet ≤ 25 km</label>
 <label>Radius <select id="rad"><option>25</option><option selected>50</option><option>100</option><option>200</option></select> km</label>
 </div></header>
+<section id="intro"><h2>Find RV parks and campgrounds that allow dogs</h2>
+<p>PetPark is a free search of 37,000+ US campgrounds and RV parks (data built 2026-12-09). Type a city or ZIP to see which parks allow pets, any leash or breed rules, and the nearest vet.</p>
+<p><b>Facts</b> quote a public source (Recreation.gov, National Park Service, OpenStreetMap) with a link and date. <b>Inferences</b> are our labeled guesses. About 4,100 parks have a sourced pet rule so far; the rest show “unknown”. Always confirm with the park.</p></section>
 <div id="st">Search a place or tap “Near me”.</div><main id="out"></main>
+<section id="faq"><h2>Pet policy FAQ</h2>
+<details><summary>Which campgrounds and RV parks allow dogs?</summary><p>Search a city, ZIP or tap Near me. Each park card shows a pet policy chip. Parks with a sourced rule show the quoted source text and link; tick “Pets allowed (fact)” to show only those.</p></details>
+<details><summary>What is the difference between a fact and an inference?</summary><p>A fact quotes a public source (Recreation.gov, NPS or OpenStreetMap) with a link and the date we last checked it. An inference is our best guess from nearby data, such as a mapped dog park, and is labeled as a guess with a dashed bar.</p></details>
+<details><summary>Are pet fees and breed restrictions listed?</summary><p>Only when a source states them. Most free sources do not publish breed rules or pet fees, so many parks show “unknown”. Call the park to confirm before you go.</p></details>
+<details><summary>I run a park. How do I fix our pet policy?</summary><p>Use the <a href="owner.html">Confirm your pet policy</a> form. A reviewer checks it against your own website before anything is published.</p></details>
+</section>
 <footer>Facts show the source quote (solid bar). Inferences are dashed and labeled. Policies change; confirm with the park before you go. Data: Recreation.gov RIDB, NPS, © OpenStreetMap contributors (ODbL). Geocoding: Nominatim. <a href="owner.html">Park owner? Confirm your pet policy</a>.</footer>
 <script src="config.js"></script><script src="app.js"></script></body></html>
