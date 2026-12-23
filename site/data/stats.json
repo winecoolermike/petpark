@@ -12,9 +12,8 @@
  "unknown": 33162,
  "with_vet_40km": 26752,
  "held": 23,
- "review_queue": 1938,
+ "review_queue": 23,
  "review_by_kind": {
-  "stale": 1915,
   "contradiction": 23
  },
  "facts_by_field": {
